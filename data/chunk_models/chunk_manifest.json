@@ -1,0 +1,75 @@
+[
+  {
+    "strategy_name": "full_doc",
+    "index_name": "rs_qa_full_doc",
+    "total_chunks": 1000,
+    "embedding_dim": 64,
+    "actual_svd_dim": 64,
+    "vectorizer_file": "D:\\Semester6\\opensearch-rs-qa\\data\\chunk_models\\rs_qa_full_doc_vectorizer.pkl",
+    "svd_file": "D:\\Semester6\\opensearch-rs-qa\\data\\chunk_models\\rs_qa_full_doc_svd.pkl",
+    "config": {
+      "name": "full_doc",
+      "type": "full"
+    }
+  },
+  {
+    "strategy_name": "sentence_2_1",
+    "index_name": "rs_qa_sentence_2_1",
+    "total_chunks": 7000,
+    "embedding_dim": 64,
+    "actual_svd_dim": 64,
+    "vectorizer_file": "D:\\Semester6\\opensearch-rs-qa\\data\\chunk_models\\rs_qa_sentence_2_1_vectorizer.pkl",
+    "svd_file": "D:\\Semester6\\opensearch-rs-qa\\data\\chunk_models\\rs_qa_sentence_2_1_svd.pkl",
+    "config": {
+      "name": "sentence_2_1",
+      "type": "sentence",
+      "sentences_per_chunk": 2,
+      "overlap_sentences": 1
+    }
+  },
+  {
+    "strategy_name": "word_60_15",
+    "index_name": "rs_qa_word_60_15",
+    "total_chunks": 1984,
+    "embedding_dim": 64,
+    "actual_svd_dim": 64,
+    "vectorizer_file": "D:\\Semester6\\opensearch-rs-qa\\data\\chunk_models\\rs_qa_word_60_15_vectorizer.pkl",
+    "svd_file": "D:\\Semester6\\opensearch-rs-qa\\data\\chunk_models\\rs_qa_word_60_15_svd.pkl",
+    "config": {
+      "name": "word_60_15",
+      "type": "word",
+      "chunk_size": 60,
+      "overlap": 15
+    }
+  },
+  {
+    "strategy_name": "word_100_20",
+    "index_name": "rs_qa_word_100_20",
+    "total_chunks": 1000,
+    "embedding_dim": 64,
+    "actual_svd_dim": 64,
+    "vectorizer_file": "D:\\Semester6\\opensearch-rs-qa\\data\\chunk_models\\rs_qa_word_100_20_vectorizer.pkl",
+    "svd_file": "D:\\Semester6\\opensearch-rs-qa\\data\\chunk_models\\rs_qa_word_100_20_svd.pkl",
+    "config": {
+      "name": "word_100_20",
+      "type": "word",
+      "chunk_size": 100,
+      "overlap": 20
+    }
+  },
+  {
+    "strategy_name": "word_140_30",
+    "index_name": "rs_qa_word_140_30",
+    "total_chunks": 1000,
+    "embedding_dim": 64,
+    "actual_svd_dim": 64,
+    "vectorizer_file": "D:\\Semester6\\opensearch-rs-qa\\data\\chunk_models\\rs_qa_word_140_30_vectorizer.pkl",
+    "svd_file": "D:\\Semester6\\opensearch-rs-qa\\data\\chunk_models\\rs_qa_word_140_30_svd.pkl",
+    "config": {
+      "name": "word_140_30",
+      "type": "word",
+      "chunk_size": 140,
+      "overlap": 30
+    }
+  }
+]

@@ -1,0 +1,5 @@
+pandas
+opensearch-py
+scikit-learn
+streamlit
+numpy
